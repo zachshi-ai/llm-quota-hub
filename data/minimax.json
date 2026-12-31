@@ -2,13 +2,13 @@
   "provider": "minimax",
   "mode": "oauth",
   "region": "cn",
-  "updated_at": "2026-12-31T18:59:07.317Z",
+  "updated_at": "2026-12-31T20:59:08.335Z",
   "token_expires_at": "2027-01-02T07:10:10.645Z",
   "model_remains": [
     {
       "start_time": 1798732800000,
       "end_time": 1798750800000,
-      "remains_time": 7229814,
+      "remains_time": 28787,
       "current_interval_total_count": 0,
       "current_interval_usage_count": 0,
       "model_name": "general",
@@ -16,7 +16,7 @@
       "current_weekly_usage_count": 0,
       "weekly_start_time": 1798387200000,
       "weekly_end_time": 1798992000000,
-      "weekly_remains_time": 248429814,
+      "weekly_remains_time": 241228787,
       "current_interval_status": 1,
       "current_interval_remaining_percent": 44,
       "current_weekly_status": 1,
@@ -26,7 +26,7 @@
     {
       "start_time": 1798732800000,
       "end_time": 1798819200000,
-      "remains_time": 75629814,
+      "remains_time": 68428787,
       "current_interval_total_count": 3,
       "current_interval_usage_count": 0,
       "model_name": "video",
@@ -34,7 +34,7 @@
       "current_weekly_usage_count": 0,
       "weekly_start_time": 1798387200000,
       "weekly_end_time": 1798992000000,
-      "weekly_remains_time": 248429814,
+      "weekly_remains_time": 241228787,
       "current_interval_status": 1,
       "current_interval_remaining_percent": 100,
       "current_weekly_status": 1,
@@ -42,8 +42,8 @@
     }
   ],
   "balance": {
-    "available_amount": 38.4,
-    "cash_balance": 38.4,
+    "available_amount": 28.33,
+    "cash_balance": 28.33,
     "voucher_balance": 0,
     "credit_balance": 0,
     "currency": "CNY"
